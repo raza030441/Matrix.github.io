@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Rewards Management</title>
+    
+    <!-- Font Awesome for Icons -->
+     <link rel="stylesheet" href="admin-rewards.css">
+     <script src="admin-rewards.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href="admin-dashboard.html" class="dashboard-btn">
+                <i class="fas fa-arrow-left"></i>
+                Return to Dashboard
+            </a>
+            <h1>Premium Rewards Management</h1>
+            <p>Configure investment packages and team leadership rewards</p>
+        </div>
+        
+        <!-- Investment Packages Section -->
+        <div class="section-title">
+            <span>Investment Packages</span>
+            <button class="add-btn" onclick="addNewPackage()">
+                <i class="fas fa-plus"></i>
+                Add New Package
+            </button>
+        </div>
+        
+        <div class="package-grid" id="investmentPackages">
+            <!-- Packages will be added by JavaScript -->
+        </div>
+        
+        <!-- Team Leadership Section -->
+        <div class="section-title team-title">
+            <span>Team Leadership</span>
+            <button class="add-btn" onclick="addNewTeamLevel()">
+                <i class="fas fa-plus"></i>
+                Add New Level
+            </button>
+        </div>
+        
+        <div class="package-grid" id="teamLeadership">
+            <!-- Team packages will be added by JavaScript -->
+        </div>
+    </div>
+
+    <script src="admin-rewards.js"></script>
+</body>
+</html>

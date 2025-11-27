@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Matrix</title>
+    <link rel="stylesheet" href="profilesitting.css">
+    <script src="profilesitting.js" defer></script>
+</head>
+<body>
+    <!-- Galaxy Background -->
+    <div class="galaxy-bg">
+        <div class="stars-container" id="starsContainer"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="Matrix Logo" class="logo-image">
+            <div class="logo-text">MATRIX</div>
+        </div>
+        <button class="back-btn" id="backBtn">
+            <i class="fas fa-arrow-left"></i> Dashboard
+        </button>
+    </nav>
+
+    <!-- Settings Page Content -->
+    <div class="settings-container">
+        <div class="settings-header">
+            <h1 class="settings-title">Account Settings</h1>
+            <p class="settings-subtitle">Manage your profile information</p>
+        </div>
+
+        <!-- Profile Picture Section -->
+        <div class="settings-section profile-picture-section">
+            <h2 class="section-title"><i class="fas fa-user-circle"></i> Profile Picture</h2>
+            
+            <div class="profile-picture-container">
+                <img src="https://i.pravatar.cc/150?img=32" alt="Profile Picture" class="profile-picture" id="profilePicture">
+                <button class="change-photo-btn" id="changePhotoBtn">
+                    <i class="fas fa-camera"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Personal Information Section -->
+        <div class="settings-section">
+            <h2 class="section-title"><i class="fas fa-user-edit"></i> Personal Information</h2>
+            
+            <div class="form-group">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-input" id="fullName" value="Annette Smith" placeholder="Enter your full name">
+                <div class="error-message" id="nameError"></div>
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" class="form-input" id="phone" value="+1 (555) 123-4567" placeholder="Enter your phone number">
+                <div class="error-message" id="phoneError"></div>
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label">Country</label>
+                <input type="text" class="form-input" id="country" value="United States" placeholder="Enter your country">
+                <div class="error-message" id="countryError"></div>
+            </div>
+        </div>
+
+        <!-- OTP Password Change Section -->
+        <div class="settings-section otp-section" id="otpSection">
+            <h2 class="section-title"><i class="fas fa-lock"></i> Change Password</h2>
+            
+            <div class="form-group">
+                <label class="form-label">Enter OTP</label>
+                <div class="otp-input-group">
+                    <input type="text" class="otp-input" maxlength="1" id="otp1">
+                    <input type="text" class="otp-input" maxlength="1" id="otp2">
+                    <input type="text" class="otp-input" maxlength="1" id="otp3">
+                    <input type="text" class="otp-input" maxlength="1" id="otp4">
+                    <input type="text" class="otp-input" maxlength="1" id="otp5">
+                    <input type="text" class="otp-input" maxlength="1" id="otp6">
+                </div>
+                <div class="error-message" id="otpError"></div>
+            </div>
+            
+            <div class="otp-fields">
+                <div class="form-group">
+                    <label class="form-label">New Password</label>
+                    <input type="password" class="form-input" id="newPassword" placeholder="Enter new password">
+                    <div class="error-message" id="passwordError"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Confirm Password</label>
+                    <input type="password" class="form-input" id="confirmPassword" placeholder="Confirm new password">
+                    <div class="error-message" id="confirmPasswordError"></div>
+                </div>
+            </div>
+            
+            <button class="send-otp-btn" id="sendOtpBtn">
+                <i class="fas fa-paper-plane"></i> Send OTP to Registered Phone
+            </button>
+        </div>
+
+        <!-- Password Change Link -->
+        <div class="password-change-link">
+            <button class="change-password-btn" id="changePasswordBtn">
+                <i class="fas fa-key"></i> Change Password via OTP
+            </button>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <button class="btn btn-secondary" id="cancelBtn">
+                <i class="fas fa-times"></i> Cancel
+            </button>
+            <button class="btn btn-primary" id="saveBtn">
+                <i class="fas fa-save"></i> Save Changes
+            </button>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div class="success-message" id="successMessage">
+        <div class="success-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <h3 id="messageTitle">Settings Updated!</h3>
+        <p id="messageText">Your changes have been saved successfully</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

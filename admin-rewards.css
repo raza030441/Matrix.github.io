@@ -1,0 +1,351 @@
+:root {
+    --gold: #FFD700;
+    --dark: #0a0a0a;
+    --bronze: #cd7f32;
+    --silver: #c0c0c0;
+    --platinum: #e5e4e2;
+    --diamond: #b9f2ff;
+    --team-leader: #6a5acd;
+    --supervisor: #836fff;
+    --director: #7b68ee;
+    --success: #28a745;
+    --danger: #dc3545;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--dark);
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.dashboard-btn {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--gold);
+    color: #121212;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+}
+
+.dashboard-btn:hover {
+    background: #ffc600;
+    transform: translateY(-50%) translateX(-5px);
+}
+
+.header h1 {
+    color: var(--gold);
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.header p {
+    color: #aaa;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.section-title {
+    color: var(--gold);
+    font-size: 1.8rem;
+    margin: 40px 0 20px;
+    padding-left: 15px;
+    border-left: 4px solid var(--gold);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.add-btn {
+    background: var(--success);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+}
+
+.add-btn:hover {
+    background: #218838;
+    transform: translateY(-2px);
+}
+
+.team-title {
+    color: var(--team-leader);
+    border-left-color: var(--team-leader);
+}
+
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.package-card {
+    background: rgba(30, 30, 30, 0.9);
+    border-radius: 12px;
+    padding: 25px;
+    border: 1px solid rgba(255, 215, 0, 0.1);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    position: relative;
+    transition: all 0.3s;
+}
+
+.package-card.inactive {
+    opacity: 0.6;
+    border-color: rgba(220, 53, 69, 0.3);
+}
+
+.package-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.package-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    font-size: 1.3rem;
+    color: #121212;
+}
+
+.bronze .package-icon { background: linear-gradient(135deg, var(--bronze), #a67c52); }
+.silver .package-icon { background: linear-gradient(135deg, var(--silver), #a6a6a6); }
+.gold .package-icon { background: linear-gradient(135deg, var(--gold), #FFA500); }
+.platinum .package-icon { background: linear-gradient(135deg, var(--platinum), #b6b6b6); }
+.diamond .package-icon { background: linear-gradient(135deg, var(--diamond), #7ec0ee); }
+.team-leader .package-icon { background: linear-gradient(135deg, var(--team-leader), #9370db); }
+.supervisor .package-icon { background: linear-gradient(135deg, var(--supervisor), #836fff); }
+.director .package-icon { background: linear-gradient(135deg, var(--director), #7b68ee); }
+
+.package-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    flex: 1;
+}
+
+.bronze .package-title { color: var(--bronze); }
+.silver .package-title { color: var(--silver); }
+.gold .package-title { color: var(--gold); }
+.platinum .package-title { color: var(--platinum); }
+.diamond .package-title { color: var(--diamond); }
+.team-leader .package-title { color: var(--team-leader); }
+.supervisor .package-title { color: var(--supervisor); }
+.director .package-title { color: var(--director); }
+
+.delete-btn {
+    background: var(--danger);
+    color: white;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.delete-btn:hover {
+    background: #c82333;
+    transform: scale(1.1);
+}
+
+.badge-preview {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.team-badge {
+    background: rgba(106, 90, 205, 0.1);
+    border: 1px solid var(--team-leader);
+    color: var(--team-leader);
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    color: #aaa;
+    font-size: 0.95rem;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    background: rgba(40, 40, 40, 0.8);
+    border: 1px solid rgba(255, 215, 0, 0.1);
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+.commission-section {
+    background: rgba(50, 50, 50, 0.5);
+    border-radius: 8px;
+    padding: 15px;
+    margin: 15px 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.commission-title {
+    color: var(--gold);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.commission-levels {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.levels-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding: 10px;
+    background: rgba(40, 40, 40, 0.8);
+    border-radius: 8px;
+}
+
+.levels-control label {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+.levels-control select {
+    background: rgba(30, 30, 30, 0.8);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    border-radius: 6px;
+    color: white;
+    padding: 5px 10px;
+}
+
+.save-btn {
+    width: 100%;
+    padding: 12px;
+    background: var(--gold);
+    color: #121212;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 10px;
+}
+
+.save-btn:hover {
+    background: #ffc600;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+}
+
+.toggle-btn {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    color: var(--danger);
+    border: 1px solid var(--danger);
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 5px;
+}
+
+.toggle-btn:hover {
+    background: var(--danger);
+    color: white;
+}
+
+.toggle-btn.active {
+    background: var(--success);
+    color: white;
+    border-color: var(--success);
+}
+
+.toggle-btn.active:hover {
+    background: #218838;
+}
+
+@media (max-width: 768px) {
+    .package-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .header h1 {
+        font-size: 2.2rem;
+    }
+
+    .dashboard-btn {
+        position: relative;
+        top: 0;
+        transform: none;
+        margin-bottom: 20px;
+    }
+
+    .commission-levels {
+        grid-template-columns: 1fr;
+    }
+}

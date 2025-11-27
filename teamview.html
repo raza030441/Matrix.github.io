@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team View - Matrix</title>
+       <link rel="stylesheet" href="teamview.css">
+    <script src="teamview.js" defer></script>
+</head>
+<body>
+    <!-- Realistic Galaxy Background with Colorful Stars -->
+    <div class="galaxy-bg">
+        <div class="galaxy-core"></div>
+        <div class="stars-container" id="starsContainer"></div>
+        <div class="nebula-1"></div>
+        <div class="nebula-2"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="Company Logo" class="logo-image">
+            <div class="logo-text">TEAM MATRIX</div>
+        </div>
+        <button class="back-btn" id="backBtn">
+            <i class="fas fa-arrow-left"></i> Back to Dashboard
+        </button>
+    </nav>
+
+    <!-- Team View Content -->
+    <div class="team-container">
+        <div class="team-header">
+            <h1 class="team-title">Team Structure</h1>
+            <div class="team-stats">
+                <div class="stat-item">
+                    <div class="stat-value">42</div>
+                    <div class="stat-label">Total Members</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">5</div>
+                    <div class="stat-label">Direct Referrals</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">37</div>
+                    <div class="stat-label">Indirect Members</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">8</div>
+                    <div class="stat-label">Active Today</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="team-controls">
+            <input type="text" class="search-box" placeholder="Search team members..." id="searchInput">
+            <div class="filter-options">
+                <button class="filter-btn active" data-filter="all">All Members</button>
+                <button class="filter-btn" data-filter="active">Active Only</button>
+                <button class="filter-btn" data-filter="direct">Direct Only</button>
+            </div>
+        </div>
+
+        <div class="team-tree">
+            <div class="tree-container" id="treeContainer">
+                <!-- Level 0 - Current User -->
+                <div class="tree-level">
+                    <div class="level-label">You (Level 0)</div>
+                    <div class="member-card active">
+                        <img src="https://i.pravatar.cc/150?img=32" alt="Your Avatar" class="member-avatar">
+                        <div class="member-name">Annette</div>
+                        <div class="member-gender"><i class="fas fa-female"></i> Female</div>
+                        <div class="member-status status-active">Active</div>
+                    </div>
+                </div>
+
+                <!-- Level 1 - Direct Referrals -->
+                <div class="tree-level">
+                    <div class="level-label">Direct Referrals (Level 1)</div>
+                    <div class="member-card">
+                        <img src="https://i.pravatar.cc/150?img=5" alt="Member Avatar" class="member-avatar">
+                        <div class="member-name">Michael</div>
+                        <div class="member-gender"><i class="fas fa-male"></i> Male</div>
+                        <div class="member-status status-active">Active</div>
+                    </div>
+                    <div class="member-card">
+                        <img src="https://i.pravatar.cc/150?img=12" alt="Member Avatar" class="member-avatar">
+                        <div class="member-name">Sarah</div>
+                        <div class="member-gender"><i class="fas fa-female"></i> Female</div>
+                        <div class="member-status status-active">Active</div>
+                    </div>
+                    <div class="member-card">
+                        <div class="default-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="member-name">Robert</div>
+                        <div class="member-gender"><i class="fas fa-male"></i> Male</div>
+                        <div class="member-status status-inactive">Inactive</div>
+                    </div>
+                    <div class="member-card">
+                        <img src="https://i.pravatar.cc/150?img=28" alt="Member Avatar" class="member-avatar">
+                        <div class="member-name">Jennifer</div>
+                        <div class="member-gender"><i class="fas fa-female"></i> Female</div>
+                        <div class="member-status status-active">Active</div>
+                    </div>
+                    <div class="member-card">
+                        <div class="default-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="member-name">David</div>
+                        <div class="member-gender"><i class="fas fa-male"></i> Male</div>
+                        <div class="member-status status-inactive">Inactive</div>
+                    </div>
+                </div>
+
+                <!-- Level 2 - Indirect Referrals -->
+                <div class="tree-level">
+                    <div class="level-label">Indirect Referrals (Level 2)</div>
+                    <div class="member-card">
+                        <img src="https://i.pravatar.cc/150?img=8" alt="Member Avatar" class="member-avatar">
+                        <div class="member-name">Emily</div>
+                        <div class="member-gender"><i class="fas fa-female"></i> Female</div>
+                        <div class="member-status status-active">Active</div>
+                    </div>
+                    <div class="member-card">
+                        <div class="default-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="member-name">James</div>
+                        <div class="member-gender"><i class="fas fa-male"></i> Male</div>
+                        <div class="member-status status-inactive">Inactive</div>
+                    </div>
+                    <div class="member-card">
+                        <img src="https://i.pravatar.cc/150?img=17" alt="Member Avatar" class="member-avatar">
+                        <div class="member-name">Lisa</div>
+                        <div class="member-gender"><i class="fas fa-female"></i> Female</div>
+                        <div class="member-status status-active">Active</div>
+                    </div>
+                    <div class="member-card">
+                        <img src="https://i.pravatar.cc/150?img=22" alt="Member Avatar" class="member-avatar">
+                        <div class="member-name">Thomas</div>
+                        <div class="member-gender"><i class="fas fa-male"></i> Male</div>
+                        <div class="member-status status-active">Active</div>
+                    </div>
+                    <div class="member-card">
+                        <div class="default-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="member-name">Amanda</div>
+                        <div class="member-gender"><i class="fas fa-female"></i> Female</div>
+                        <div class="member-status status-inactive">Inactive</div>
+                    </div>
+                    <div class="member-card">
+                        <img src="https://i.pravatar.cc/150?img=35" alt="Member Avatar" class="member-avatar">
+                        <div class="member-name">Christopher</div>
+                        <div class="member-gender"><i class="fas fa-male"></i> Male</div>
+                        <div class="member-status status-active">Active</div>
+                    </div>
+                </div>
+
+                <!-- Level 3 - Further Downline -->
+                <div class="tree-level">
+                    <div class="level-label">Downline (Level 3+)</div>
+                    <div class="member-card">
+                        <div class="default-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="member-name">Jessica</div>
+                        <div class="member-gender"><i class="fas fa-female"></i> Female</div>
+                        <div class="member-status status-active">Active</div>
+                    </div>
+                    <div class="member-card">
+                        <img src="https://i.pravatar.cc/150?img=41" alt="Member Avatar" class="member-avatar">
+                        <div class="member-name">Daniel</div>
+                        <div class="member-gender"><i class="fas fa-male"></i> Male</div>
+                        <div class="member-status status-active">Active</div>
+                    </div>
+                    <div class="member-card">
+                        <div class="default-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="member-name">Michelle</div>
+                        <div class="member-gender"><i class="fas fa-female"></i> Female</div>
+                        <div class="member-status status-inactive">Inactive</div>
+                    </div>
+                    <div class="member-card">
+                        <img src="https://i.pravatar.cc/150?img=49" alt="Member Avatar" class="member-avatar">
+                        <div class="member-name">Kevin</div>
+                        <div class="member-gender"><i class="fas fa-male"></i> Male</div>
+                        <div class="member-status status-active">Active</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoX | Sign Up</title>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="signup.css">
+     <script src="signup.js"></script>
+</head>
+<body>
+    <div class="stars-container" id="starsContainer"></div>
+    
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+        <div class="loading-text">Securing your account</div>
+    </div>
+    
+    <div class="card" id="signupCard">
+        <div class="logo">
+            <div class="logo-icon"></div>
+            <span class="logo-text">CryptoX</span>
+        </div>
+        
+        <h1 class="form-title">Join CryptoX</h1>
+        
+        <form id="signupForm">
+            <div class="name-group">
+                <div class="input-group">
+                    <input type="text" id="firstName" placeholder="First name" required>
+                    <div class="error-message" id="firstNameError">First name is required</div>
+                </div>
+                
+                <div class="input-group">
+                    <input type="text" id="lastName" placeholder="Last name" required>
+                    <div class="error-message" id="lastNameError">Last name is required</div>
+                </div>
+            </div>
+            
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Create username" required>
+                <div class="error-message" id="usernameError">Username must be at least 3 characters long</div>
+            </div>
+            
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Your email address" required>
+                <div class="error-message" id="emailError">Please enter a valid email address</div>
+            </div>
+            
+            <div class="input-group">
+                <input type="text" id="country" placeholder="Your country" required>
+                <div class="error-message" id="countryError">Please enter your country</div>
+            </div>
+            
+            <div class="input-group">
+                <input type="tel" id="phone" placeholder="Phone number" required>
+                <div class="error-message" id="phoneError">Please enter a valid phone number</div>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Create password" required>
+                <div class="password-strength">
+                    <span class="weak"></span>
+                    <span class="medium"></span>
+                    <span class="strong"></span>
+                </div>
+                <div class="error-message" id="passwordError">Password does not meet requirements</div>
+            </div>
+            
+            <p class="password-hint">Password must contain at least 8 characters including:<br>• One number (0-9)<br>• One special character (!@#$%^&*)<br>• One uppercase letter (A-Z)</p>
+            
+            <div class="input-group">
+                <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+                <div class="error-message" id="confirmPasswordError">Passwords do not match</div>
+            </div>
+            
+            <div class="checkbox-group">
+                <input type="checkbox" id="rememberMe" checked>
+                <label for="rememberMe">Accept Terms And Conditions</label>
+                <div class="error-message" id="termsError">You must accept the terms and conditions</div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" id="signupBtn">
+                <i class="fas fa-user-plus"></i> Create Account
+            </button>
+            
+            <button type="button" class="btn btn-google" id="googleSignupBtn">
+                <span class="google-icon">
+                    <i class="fab fa-google"></i>
+                </span>
+                Continue with Google
+            </button>
+        </form>
+        
+        <div class="login-link">
+            Already have an account? <a href="#" id="loginLink">Sign In</a>
+        </div>
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
